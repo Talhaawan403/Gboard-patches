@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Validate preview assets
         id: assets
@@ -65,7 +65,7 @@ jobs:
           "version=$version" >> $env:GITHUB_OUTPUT
 
       - name: Publish preview release
-        uses: softprops/action-gh-release@v3
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3
         with:
           tag_name: ${{ github.ref_name }}
           name: Custom Theme Previews ${{ steps.assets.outputs.version }}
